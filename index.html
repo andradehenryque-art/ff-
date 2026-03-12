@@ -1,0 +1,80 @@
+!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palmeiras - O Verdão</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #006747;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #ffffff;
+        }
+        #info {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #004d29;
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #ffcc00;
+            color: #006747;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #ffb300;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Palmeiras - O Verdão</h1>
+
+    <p>Bem-vindo ao site oficial do Palmeiras! Clique abaixo para saber mais sobre o time.</p>
+
+    <button onclick="mostrarInformacoes()">Mostrar Informações</button>
+
+    <div id="info" style="display: none;">
+        <h2>Informações sobre o Palmeiras:</h2>
+        <ul>
+            <li><strong>Fundação:</strong> 26 de agosto de 1914</li>
+            <li><strong>Estádio:</strong> Allianz Parque</li>
+            <li><strong>Apelido:</strong> Verdão</li>
+            <li><strong>Principais Títulos:</strong> Campeão Brasileiro, Copa Libertadores</li>
+            <li><strong>Cor:</strong> Verde e branco</li>
+        </ul>
+        <p>O Palmeiras é um dos clubes mais tradicionais do futebol brasileiro e mundial, com uma história cheia de conquistas.</p>
+    </div>
+
+    <script>
+        function mostrarInformacoes() {
+            var infoDiv = document.getElementById('info');
+            if (infoDiv.style.display === "none") {
+                infoDiv.style.display = "block";
+            } else {
+                infoDiv.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
+Explicação:
+
+O código cria uma página simples sobre o Palmeiras com o título "Palmeiras - O Verdão".
+
+Ao clicar no botão, é mostrado um conjunto de informações sobre o time, como a data de fundação, estádio, principais títulos e cores.
+
+O conteúdo de informações está inicialmente escondido (display: none), e ao clicar no botão, ele é revelado ou escondido, dependendo do estado atual.
+
+Você pode salvar esse código em um arquivo com a extensão .html e abri-lo em um navegador para visualizar o resultado.
